@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO básico -->
+  <title>Luan Braune | Estudante de Estatística | Python, Dados &amp; IA</title>
+  <meta name="description" content="Luan Ribeiro Braune, estudante de Estatística na UFF. Busca estágio em dados, IA, BI e desenvolvimento Python, em Niterói/RJ." />
+  <meta name="author" content="Luan Ribeiro Braune" />
+  <link rel="canonical" href="https://lpnetpy.github.io/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://lpnetpy.github.io/" />
+  <meta property="og:title" content="Luan Braune | Python, Dados &amp; IA" />
+  <meta property="og:description" content="Luan Ribeiro Braune, estudante de Estatística na UFF. Busca estágio em dados, IA, BI e desenvolvimento Python, em Niterói/RJ." />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:image" content="https://lpnetpy.github.io/assets/img/og-cover.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Luan Braune: Python, Dados e IA. Estudante de Estatística na UFF." />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <meta name="theme-color" content="#0b0e13" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/head.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Grão de textura decorativo -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ===================== NAVEGAÇÃO ===================== -->
+  <header class="site-header" id="topo">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a class="nav__brand" href="#top" aria-label="Voltar ao topo">
+        <span class="nav__brand-mark" aria-hidden="true">&gt;_</span>
+        <span class="nav__brand-name">lpnet<span class="accent">py</span></span>
+      </a>
+
+      <button class="nav__toggle" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+        <span class="nav__toggle-bar" aria-hidden="true"></span>
+        <span class="nav__toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <ul class="nav__menu" id="menu-principal">
+        <li><a class="nav__link" href="#projeto">Projetos</a></li>
+        <li><a class="nav__link" href="#sobre">Sobre</a></li>
+        <li><a class="nav__link" href="#habilidades">Habilidades</a></li>
+        <li><a class="nav__link nav__link--cta" href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="availability reveal"><span class="availability__dot" aria-hidden="true"></span>Disponível para estágio</p>
+          <p class="eyebrow reveal">Niterói, RJ · Estatística na UFF</p>
+
+          <h1 class="d-8 hero__title reveal" id="hero-titulo">
+            Luan Braune<br />
+            <em>Python, Dados &amp; IA<span class="accent">.</span></em>
+          </h1>
+
+          <p class="d-16 hero__lede reveal">
+            Procuro uma vaga em dados, BI, IA ou desenvolvimento Python.
+          </p>
+
+          <div class="d-24 hero__actions reveal">
+            <a class="btn btn--primary" href="#projeto">Ver projetos</a>
+            <a class="btn btn--ghost" href="https://www.linkedin.com/in/luanbraune/" rel="noopener" target="_blank">LinkedIn<span class="visually-hidden"> (abre em nova aba)</span></a>
+            <a class="btn btn--ghost" href="https://github.com/lpnetpy" rel="noopener" target="_blank">GitHub<span class="visually-hidden"> (abre em nova aba)</span></a>
+          </div>
+        </div>
+
+        <div class="d-20 hero__portrait reveal">
+          <figure class="portrait-frame">
+            <div class="portrait-crop">
+              <img src="assets/img/luan.jpg" alt="Foto de Luan Braune" width="400" height="400" />
+            </div>
+            <figcaption class="visually-hidden">Luan Braune</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <a class="hero__scroll-hint" href="#projeto" aria-label="Rolar para os projetos">
+        <span aria-hidden="true">↓</span>
+      </a>
+    </section>
+
+    <!-- ===================== PROJETOS ===================== -->
+    <section class="section" id="projeto" aria-labelledby="projeto-titulo">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="eyebrow"><span class="eyebrow__num" aria-hidden="true">01</span>Projetos</p>
+          <h2 class="section__title" id="projeto-titulo">Três problemas, <em>três projetos</em>.</h2>
+        </header>
+
+        <div class="project-grid">
+          <a class="project-card reveal" href="#volei">
+            <img src="assets/img/volei-painel.png" alt="Painel com simulador de jogo e ranking Elo" width="1225" height="900" />
+            <span class="project-card__body">
+              <span class="tech-card__tag">Dados · Com IA</span>
+              <h3 class="project-card__title">Preditor de vôlei</h3>
+              <span class="project-card__text">Estima quem vence e por qual placar na liga polonesa, com validação no tempo.</span>
+              <span class="project-card__metric"><strong>71,2%</strong> de acerto em 810 jogos</span>
+              <span class="project-card__more">Ver detalhes <span aria-hidden="true">↓</span></span>
+            </span>
+          </a>
+          <a class="d-6 project-card reveal" href="#asm">
+            <img src="assets/img/asm-pesquisa.png" alt="Tela de pesquisa do ASM com dados fictícios" width="1907" height="1003" />
+            <span class="project-card__body">
+              <span class="tech-card__tag">Desktop · Com IA</span>
+              <h3 class="project-card__title">ASM</h3>
+              <span class="project-card__text">Protótipo que lê documentos de crédito com OCR local, identifica e arquiva.</span>
+              <span class="project-card__metric"><strong>577</strong> testes automatizados</span>
+              <span class="project-card__more">Ver detalhes <span aria-hidden="true">↓</span></span>
+            </span>
+          </a>
+          <a class="d-12 project-card reveal" href="#lume">
+            <img src="assets/img/lume-dashboard.png" alt="Dashboard do Lume com gastos fictícios" width="1428" height="900" />
+            <span class="project-card__body">
+              <span class="tech-card__tag">Web · Com IA</span>
+              <h3 class="project-card__title">Lume</h3>
+              <span class="project-card__text">Organiza as faturas do cartão e mostra para onde o dinheiro foi.</span>
+              <span class="project-card__metric"><strong>12 meses</strong> de parcelas projetadas</span>
+              <span class="project-card__more">Ver detalhes <span aria-hidden="true">↓</span></span>
+            </span>
+          </a>
+        </div>
+        <p class="project-grid__note">Nas telas do ASM e do Lume, os dados são fictícios.</p>
+
+        <div class="analysis">
+          <div class="analysis__head reveal">
+            <p class="analysis__kicker">Por dentro do preditor de vôlei</p>
+            <h3 class="case__subtitle">Acertar é só metade. A outra é saber <em>o quanto confiar</em>.</h3>
+          </div>
+          <div class="analysis__grid">
+            <figure class="chart reveal">
+              <figcaption class="chart__title">Quando o modelo diz 70%, acontece 70%?
+                <span>Quanto mais perto da diagonal, melhor. Ponto maior, mais jogos.</span>
+              </figcaption>
+              <ul class="chart__legend" role="list">
+                <li><span class="key key--elo" aria-hidden="true"></span>Elo</li>
+                <li><span class="key key--campanha" aria-hidden="true"></span>Campanha recente</li>
+                <li><span class="key key--ideal" aria-hidden="true"></span>Perfeito</li>
+              </ul>
+              <svg class="chart__svg" viewBox="0 0 520 470" role="img" aria-labelledby="calib-desc">
+                <desc id="calib-desc">Curvas de calibração do Elo e da campanha recente em 810 jogos. As duas ficam perto da diagonal da calibração perfeita.</desc>
+                <line class="chart__grid" x1="78" y1="392" x2="496" y2="392" />
+                <text class="chart__tick" x="66" y="398" text-anchor="end">0%</text>
+                <text class="chart__tick" x="78" y="420" text-anchor="middle">0%</text>
+                <line class="chart__grid" x1="78" y1="318.0" x2="496" y2="318.0" />
+                <text class="chart__tick" x="66" y="324.0" text-anchor="end">20%</text>
+                <text class="chart__tick" x="161.6" y="420" text-anchor="middle">20%</text>
+                <line class="chart__grid" x1="78" y1="244.0" x2="496" y2="244.0" />
+                <text class="chart__tick" x="66" y="250.0" text-anchor="end">40%</text>
+                <text class="chart__tick" x="245.2" y="420" text-anchor="middle">40%</text>
+                <line class="chart__grid" x1="78" y1="170.0" x2="496" y2="170.0" />
+                <text class="chart__tick" x="66" y="176.0" text-anchor="end">60%</text>
+                <text class="chart__tick" x="328.8" y="420" text-anchor="middle">60%</text>
+                <line class="chart__grid" x1="78" y1="96.0" x2="496" y2="96.0" />
+                <text class="chart__tick" x="66" y="102.0" text-anchor="end">80%</text>
+                <text class="chart__tick" x="412.4" y="420" text-anchor="middle">80%</text>
+                <line class="chart__grid" x1="78" y1="22" x2="496" y2="22" />
+                <text class="chart__tick" x="66" y="28" text-anchor="end">100%</text>
+                <text class="chart__tick" x="496" y="420" text-anchor="middle">100%</text>
+                <line class="chart__ideal" x1="78" y1="392" x2="496" y2="22" />
+                <text class="chart__tick" x="287.0" y="454" text-anchor="middle">chance prevista pelo modelo</text>
+                <text class="chart__tick" transform="translate(18 207.0) rotate(-90)" text-anchor="middle">vitórias que aconteceram</text>
+                <polyline class="chart__line chart__line--campanha" points="138.6,321.1 180.7,334.7 220.2,268.7 259.8,262.5 305.4,185.3 350.5,122.2 392.0,126.2 432.0,99.1 464.8,79.8" />
+                <g><title>Campanha recente: previu 14,5%, aconteceu 19,1% (47 jogos)</title><circle class="chart__hit" cx="138.6" cy="321.1" r="14" /><rect class="chart__mark chart__mark--campanha" x="133.1" y="315.6" width="11.1" height="11.1" rx="1.5" /></g>
+                <g><title>Campanha recente: previu 24,6%, aconteceu 15,5% (84 jogos)</title><circle class="chart__hit" cx="180.7" cy="334.7" r="14" /><rect class="chart__mark chart__mark--campanha" x="174.1" y="328.1" width="13.2" height="13.2" rx="1.5" /></g>
+                <g><title>Campanha recente: previu 34,0%, aconteceu 33,3% (75 jogos)</title><circle class="chart__hit" cx="220.2" cy="268.7" r="14" /><rect class="chart__mark chart__mark--campanha" x="213.8" y="262.3" width="12.8" height="12.8" rx="1.5" /></g>
+                <g><title>Campanha recente: previu 43,5%, aconteceu 35,0% (120 jogos)</title><circle class="chart__hit" cx="259.8" cy="262.5" r="14" /><rect class="chart__mark chart__mark--campanha" x="252.3" y="255.0" width="15.0" height="15.0" rx="1.5" /></g>
+                <g><title>Campanha recente: previu 54,4%, aconteceu 55,9% (111 jogos)</title><circle class="chart__hit" cx="305.4" cy="185.3" r="14" /><rect class="chart__mark chart__mark--campanha" x="298.1" y="178.0" width="14.6" height="14.6" rx="1.5" /></g>
+                <g><title>Campanha recente: previu 65,2%, aconteceu 72,9% (133 jogos)</title><circle class="chart__hit" cx="350.5" cy="122.2" r="14" /><rect class="chart__mark chart__mark--campanha" x="342.8" y="114.5" width="15.5" height="15.5" rx="1.5" /></g>
+                <g><title>Campanha recente: previu 75,1%, aconteceu 71,8% (103 jogos)</title><circle class="chart__hit" cx="392.0" cy="126.2" r="14" /><rect class="chart__mark chart__mark--campanha" x="384.9" y="119.1" width="14.3" height="14.3" rx="1.5" /></g>
+                <g><title>Campanha recente: previu 84,7%, aconteceu 79,2% (96 jogos)</title><circle class="chart__hit" cx="432.0" cy="99.1" r="14" /><rect class="chart__mark chart__mark--campanha" x="425.0" y="92.1" width="13.9" height="13.9" rx="1.5" /></g>
+                <g><title>Campanha recente: previu 92,5%, aconteceu 84,4% (32 jogos)</title><circle class="chart__hit" cx="464.8" cy="79.8" r="14" /><rect class="chart__mark chart__mark--campanha" x="459.9" y="74.9" width="9.9" height="9.9" rx="1.5" /></g>
+                <polyline class="chart__line chart__line--elo" points="111.2,335.1 142.2,348.1 182.9,309.2 225.4,288.5 267.2,234.0 309.1,195.1 349.0,136.8 391.8,113.1 430.3,108.5 465.7,68.2" />
+                <g><title>Elo: previu 8,0%, aconteceu 15,4% (13 jogos)</title><circle class="chart__hit" cx="111.2" cy="335.1" r="14" /><circle class="chart__mark chart__mark--elo" cx="111.2" cy="335.1" r="4.5" /></g>
+                <g><title>Elo: previu 15,3%, aconteceu 11,9% (59 jogos)</title><circle class="chart__hit" cx="142.2" cy="348.1" r="14" /><circle class="chart__mark chart__mark--elo" cx="142.2" cy="348.1" r="6.7" /></g>
+                <g><title>Elo: previu 25,1%, aconteceu 22,4% (76 jogos)</title><circle class="chart__hit" cx="182.9" cy="309.2" r="14" /><circle class="chart__mark chart__mark--elo" cx="182.9" cy="309.2" r="7.3" /></g>
+                <g><title>Elo: previu 35,3%, aconteceu 28,0% (93 jogos)</title><circle class="chart__hit" cx="225.4" cy="288.5" r="14" /><circle class="chart__mark chart__mark--elo" cx="225.4" cy="288.5" r="7.8" /></g>
+                <g><title>Elo: previu 45,3%, aconteceu 42,7% (89 jogos)</title><circle class="chart__hit" cx="267.2" cy="234.0" r="14" /><circle class="chart__mark chart__mark--elo" cx="267.2" cy="234.0" r="7.7" /></g>
+                <g><title>Elo: previu 55,3%, aconteceu 53,2% (109 jogos)</title><circle class="chart__hit" cx="309.1" cy="195.1" r="14" /><circle class="chart__mark chart__mark--elo" cx="309.1" cy="195.1" r="8.2" /></g>
+                <g><title>Elo: previu 64,8%, aconteceu 69,0% (116 jogos)</title><circle class="chart__hit" cx="349.0" cy="136.8" r="14" /><circle class="chart__mark chart__mark--elo" cx="349.0" cy="136.8" r="8.4" /></g>
+                <g><title>Elo: previu 75,1%, aconteceu 75,4% (130 jogos)</title><circle class="chart__hit" cx="391.8" cy="113.1" r="14" /><circle class="chart__mark chart__mark--elo" cx="391.8" cy="113.1" r="8.8" /></g>
+                <g><title>Elo: previu 84,3%, aconteceu 76,6% (77 jogos)</title><circle class="chart__hit" cx="430.3" cy="108.5" r="14" /><circle class="chart__mark chart__mark--elo" cx="430.3" cy="108.5" r="7.3" /></g>
+                <g><title>Elo: previu 92,8%, aconteceu 87,5% (48 jogos)</title><circle class="chart__hit" cx="465.7" cy="68.2" r="14" /><circle class="chart__mark chart__mark--elo" cx="465.7" cy="68.2" r="6.3" /></g>
+              </svg>
+              <details class="chart__data">
+                <summary>Ver números</summary>
+                <table>
+                  <thead><tr><th>Modelo</th><th>Previu</th><th>Ocorreu</th><th>Jogos</th></tr></thead>
+                  <tbody><tr><td>Elo</td><td>8,0%</td><td>15,4%</td><td>13</td></tr><tr><td>Elo</td><td>15,3%</td><td>11,9%</td><td>59</td></tr><tr><td>Elo</td><td>25,1%</td><td>22,4%</td><td>76</td></tr><tr><td>Elo</td><td>35,3%</td><td>28,0%</td><td>93</td></tr><tr><td>Elo</td><td>45,3%</td><td>42,7%</td><td>89</td></tr><tr><td>Elo</td><td>55,3%</td><td>53,2%</td><td>109</td></tr><tr><td>Elo</td><td>64,8%</td><td>69,0%</td><td>116</td></tr><tr><td>Elo</td><td>75,1%</td><td>75,4%</td><td>130</td></tr><tr><td>Elo</td><td>84,3%</td><td>76,6%</td><td>77</td></tr><tr><td>Elo</td><td>92,8%</td><td>87,5%</td><td>48</td></tr><tr><td>Campanha</td><td>14,5%</td><td>19,1%</td><td>47</td></tr><tr><td>Campanha</td><td>24,6%</td><td>15,5%</td><td>84</td></tr><tr><td>Campanha</td><td>34,0%</td><td>33,3%</td><td>75</td></tr><tr><td>Campanha</td><td>43,5%</td><td>35,0%</td><td>120</td></tr><tr><td>Campanha</td><td>54,4%</td><td>55,9%</td><td>111</td></tr><tr><td>Campanha</td><td>65,2%</td><td>72,9%</td><td>133</td></tr><tr><td>Campanha</td><td>75,1%</td><td>71,8%</td><td>103</td></tr><tr><td>Campanha</td><td>84,7%</td><td>79,2%</td><td>96</td></tr><tr><td>Campanha</td><td>92,5%</td><td>84,4%</td><td>32</td></tr></tbody>
+                </table>
+              </details>
+            </figure>
+            <div class="analysis__side">
+              <figure class="d-12 chart reveal">
+                <figcaption class="chart__title">Quem acerta o vencedor
+                  <span>810 jogos de validação, em 4 temporadas.</span>
+                </figcaption>
+                <svg class="chart__svg" viewBox="0 0 520 252" role="img" aria-labelledby="acerto-desc">
+                <desc id="acerto-desc">Acerto do vencedor: Elo 71,2%, campanha recente 71,6%, sempre o mandante 52,7%.</desc>
+                <text class="chart__label" x="4" y="28">Elo</text>
+                <text class="chart__value" x="508" y="28" text-anchor="end">71,2%</text>
+                <rect class="chart__track" x="4" y="42" width="504" height="20" rx="4" />
+                <path class="chart__bar chart__bar--elo" d="M4 42h352.2a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-352.2z"><title>Elo: 71,2% de acerto</title></path>
+                <text class="chart__label" x="4" y="114">Campanha recente</text>
+                <text class="chart__value" x="508" y="114" text-anchor="end">71,6%</text>
+                <rect class="chart__track" x="4" y="128" width="504" height="20" rx="4" />
+                <path class="chart__bar chart__bar--campanha" d="M4 128h354.0a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-354.0z"><title>Campanha recente: 71,6% de acerto</title></path>
+                <text class="chart__label" x="4" y="200">Sempre o mandante</text>
+                <text class="chart__value" x="508" y="200" text-anchor="end">52,7%</text>
+                <rect class="chart__track" x="4" y="214" width="504" height="20" rx="4" />
+                <path class="chart__bar chart__bar--mandante" d="M4 214h259.6a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-259.6z"><title>Sempre o mandante: 52,7% de acerto</title></path>
+              </svg>
+              </figure>
+              <div class="finding reveal">
+                <h4>Acerto engana</h4>
+                <p>A campanha recente acerta um pouco mais, mas o Elo dá probabilidades um pouco melhores
+                (Brier 0,194 contra 0,199). Nessa métrica, a diferença ainda não é conclusiva.</p>
+              </div>
+              <div class="finding reveal">
+                <h4>Os sets não são independentes</h4>
+                <p>Tratando como independentes, o modelo previa cerca de 30% de tie-breaks, e o real foi 21,7%.
+                Com um "efeito do dia", a previsão caiu para 24,9%.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-list">
+        <details class="project-details" id="volei">
+          <summary>
+            <h3 class="project-details__title">Preditor de vôlei</h3>
+            <span class="project-details__sub">método, painel e resultados</span>
+            <span class="project-details__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="project-details__body">
+            <p class="section__lede">
+              Modelo estatístico em Python que estima a chance de vitória de cada time e a
+              probabilidade de cada placar em sets.
+            </p>
+            <ul class="traits" role="list" aria-label="Tecnologias do preditor de vôlei">
+              <li>Python</li>
+              <li>pandas</li>
+              <li>scikit-learn</li>
+              <li>statsmodels</li>
+              <li>Jupyter</li>
+              <li>pytest</li>
+              <li>D3.js</li>
+              <li>IA generativa no desenvolvimento</li>
+            </ul>
+          <p class="case__status">
+            <strong>Em desenvolvimento, com a análise principal feita.</strong>
+            Trouxe a pergunta, a hipótese inicial e os dados, e decidi os rumos e o escopo.
+            O Claude Code escreveu o código e as conclusões e propôs escolhas de método.
+          </p>
+            <div class="case__media">
+              <figure class="media-frame media-frame--wide">
+                <a class="zoom" href="assets/img/volei-painel.png" target="_blank" rel="noopener" aria-label="Ampliar imagem: Simulador de jogo e ranking Elo da PlusLiga"><img src="assets/img/volei-painel.png" alt="Simulador de jogo e ranking Elo da PlusLiga" width="1225" height="900" loading="lazy" /></a>
+                <figcaption>Simulador e ranking. Os 72,5% do painel são só de 2022/23. Nas 4 temporadas de validação são 71,2%.</figcaption>
+              </figure>
+              <figure class="media-frame media-frame--wide">
+                <a class="zoom" href="assets/img/volei-elo.png" target="_blank" rel="noopener" aria-label="Ampliar imagem: Evolução do Elo de 2008 a 2023 e últimas previsões"><img src="assets/img/volei-elo.png" alt="Evolução do Elo de 2008 a 2023 e últimas previsões" width="1225" height="900" loading="lazy" /></a>
+                <figcaption>Força dos times de 2008 a 2023 e previsões feitas antes de cada jogo.</figcaption>
+              </figure>
+            </div>
+          <ul class="tech-grid" role="list">
+            <li class="tech-card">
+              <span class="tech-card__tag">Dados</span>
+              <h4>2.639 jogos</h4>
+              <p>23 times em 14 temporadas, de 2008 a 2023. Base pública do Kaggle, com origem no site oficial da liga.</p>
+            </li>
+            <li class="tech-card">
+              <span class="tech-card__tag">Vencedor</span>
+              <h4>Elo ajustado</h4>
+              <p>Considera mando de quadra, margem em sets e regressão à média entre temporadas.</p>
+            </li>
+            <li class="tech-card">
+              <span class="tech-card__tag">Placar</span>
+              <h4>Probabilidade por sets</h4>
+              <p>Estima de 3-0 a 0-3. Um modelo exploratório inclui a variação de desempenho no dia do jogo.</p>
+            </li>
+            <li class="tech-card">
+              <span class="tech-card__tag">Validação</span>
+              <h4>Janela móvel no tempo</h4>
+              <p>Avaliação por acerto, Brier, log loss e calibração, com testes contra vazamento de dados.</p>
+            </li>
+            <li class="tech-card">
+              <span class="tech-card__tag">Descoberta</span>
+              <h4>Mais variáveis não ajudaram</h4>
+              <p>Descanso, mata-mata, outras variáveis de contexto e gradient boosting não trouxeram ganho detectável além do Elo.</p>
+            </li>
+            <li class="tech-card">
+              <span class="tech-card__tag">Entrega</span>
+              <h4>Notebooks e painel</h4>
+              <p>4 notebooks, 48 testes e um painel local com ranking, simulador, histórico e previsões passadas.</p>
+            </li>
+          </ul>
+          </div>
+        </details>
+        <details class="project-details" id="asm">
+          <summary>
+            <h3 class="project-details__title">ASM</h3>
+            <span class="project-details__sub">como funciona, telas e decisões técnicas</span>
+            <span class="project-details__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="project-details__body">
+          <p class="section__lede">
+            App Windows para crédito consignado que lê PDFs e imagens com <strong>OCR local</strong>,
+            identifica cliente e tipo de documento e arquiva ou envia para revisão.
+          </p>
+          <ul class="traits" role="list" aria-label="Tecnologias do ASM">
+            <li>Python</li>
+            <li>OCR</li>
+            <li>SQLite</li>
+            <li>React</li>
+            <li>TypeScript</li>
+            <li>pytest</li>
+            <li>Desktop Windows</li>
+            <li>IA generativa</li>
+          </ul>
+        <p class="case__status">
+          <strong>Projeto de uso particular. Protótipo pausado, testado com dados sintéticos.</strong>
+          Desenvolvido em julho e outubro de 2026 com IA generativa (vibe coding). O código foi gerado
+          com IA. Meu papel foi direcionar, revisar, testar e decidir sobre o produto.
+        </p>
+
+        <!-- Problema / Solução -->
+        <div class="case__duo">
+          <article class="case-panel" aria-labelledby="case-problema">
+            <h3 class="case-panel__title" id="case-problema">O problema</h3>
+            <p>
+              No crédito consignado, cada cliente envolve vários documentos, como identidade,
+              contracheque, comprovante e extrato, que chegam com nomes genéricos. O ASM foi criado
+              para identificar, renomear e arquivar esses arquivos no próprio computador.
+            </p>
+          </article>
+
+          <article class="case-panel case-panel--accent" aria-labelledby="case-solucao">
+            <h3 class="case-panel__title" id="case-solucao">A solução</h3>
+            <p>
+              O app monitora uma pasta, extrai o texto do PDF ou aplica OCR, procura CPF, nome, tipo
+              e mês e arquiva na pasta do cliente, <strong>sem enviar documentos para a nuvem</strong>.
+              Quando falta confiança, envia para revisão e explica o motivo.
+            </p>
+          </article>
+        </div>
+
+        <!-- Pipeline -->
+        <div class="case__pipeline" role="list" aria-label="Como o ASM funciona, em cinco etapas">
+          <div class="pipeline-step" role="listitem">
+            <span class="pipeline-step__num" aria-hidden="true">1</span>
+            <h4 class="pipeline-step__title">Monitora</h4>
+            <p>Acompanha a pasta de entrada.</p>
+          </div>
+          <div class="pipeline-step" role="listitem">
+            <span class="pipeline-step__num" aria-hidden="true">2</span>
+            <h4 class="pipeline-step__title">Lê</h4>
+            <p>Usa o texto do PDF ou aplica OCR local.</p>
+          </div>
+          <div class="pipeline-step" role="listitem">
+            <span class="pipeline-step__num" aria-hidden="true">3</span>
+            <h4 class="pipeline-step__title">Identifica</h4>
+            <p>CPF, nome, tipo de documento e mês de referência.</p>
+          </div>
+          <div class="pipeline-step" role="listitem">
+            <span class="pipeline-step__num" aria-hidden="true">4</span>
+            <h4 class="pipeline-step__title">Arquiva</h4>
+            <p>Na pasta do cliente ou, na dúvida, na Revisão.</p>
+          </div>
+          <div class="pipeline-step" role="listitem">
+            <span class="pipeline-step__num" aria-hidden="true">5</span>
+            <h4 class="pipeline-step__title">Encontra</h4>
+            <p>Busca full-text por nome, CPF ou conteúdo.</p>
+          </div>
+        </div>
+
+        <!-- Screenshots -->
+        <p class="case__demo-note">Telas da interface clássica em PySide6, de julho de 2026, com dados fictícios. A interface atual, em React, é diferente.</p>
+        <div class="case__media" aria-label="Capturas de tela do ASM">
+          <figure class="media-frame media-frame--wide">
+            <a class="zoom" href="assets/img/asm-pesquisa.png" target="_blank" rel="noopener" aria-label="Ampliar imagem: Tela de Pesquisa do ASM: tabela de documentos classificados por tipo e cliente, com pré-visualização de um contracheque ao lado"><img src="assets/img/asm-pesquisa.png" alt="Tela de Pesquisa do ASM: tabela de documentos classificados por tipo e cliente, com pré-visualização de um contracheque ao lado" width="1907" height="1003" loading="lazy" /></a>
+            <figcaption>Pesquisa por nome, CPF, empresa ou conteúdo do documento. <em>Dados fictícios.</em></figcaption>
+          </figure>
+          <figure class="media-frame">
+            <a class="zoom" href="assets/img/asm-inicio.png" target="_blank" rel="noopener" aria-label="Ampliar imagem: Tela inicial do ASM: métricas de clientes e documentos organizados, contracheques pendentes e atividade recente"><img src="assets/img/asm-inicio.png" alt="Tela inicial do ASM: métricas de clientes e documentos organizados, contracheques pendentes e atividade recente" width="1909" height="1003" loading="lazy" /></a>
+            <figcaption>Visão geral: métricas, pendências do mês e atividade recente. <em>Dados fictícios.</em></figcaption>
+          </figure>
+          <figure class="media-frame">
+            <a class="zoom" href="assets/img/asm-revisao.png" target="_blank" rel="noopener" aria-label="Ampliar imagem: Tela de Revisão do ASM: documento em dúvida com pré-visualização e formulário para confirmar cliente, tipo e mês"><img src="assets/img/asm-revisao.png" alt="Tela de Revisão do ASM: documento em dúvida com pré-visualização e formulário para confirmar cliente, tipo e mês" width="1911" height="1005" loading="lazy" /></a>
+            <figcaption>Revisão: confirmar ou corrigir o que o app não identificou. <em>Dados fictícios.</em></figcaption>
+          </figure>
+          <figure class="media-frame media-frame--wide">
+            <a class="zoom" href="assets/img/asm-clientes.png" target="_blank" rel="noopener" aria-label="Ampliar imagem: Tela de Clientes do ASM: dados do cliente, checklist de documentos do processo e lista de arquivos anexados"><img src="assets/img/asm-clientes.png" alt="Tela de Clientes do ASM: dados do cliente, checklist de documentos do processo e lista de arquivos anexados" width="1909" height="1003" loading="lazy" /></a>
+            <figcaption>Clientes: dados, checklist do processo e documentos anexados. <em>Dados fictícios.</em></figcaption>
+          </figure>
+        </div>
+
+        <!-- Decisões técnicas -->
+        <div class="case__tech">
+          <h3 class="case__subtitle">Decisões técnicas</h3>
+          <ul class="tech-grid" role="list">
+            <li class="tech-card">
+              <span class="tech-card__tag">Interface</span>
+              <h4>React + TypeScript</h4>
+              <p>Janela desktop com WebView2. A interface começou em PySide6, que segue como alternativa, com o mesmo motor em Python.</p>
+            </li>
+            <li class="tech-card">
+              <span class="tech-card__tag">Leitura</span>
+              <h4>RapidOCR + ONNX Runtime</h4>
+              <p>OCR com modelo pronto, sem API de nuvem. A classificação usa regras e palavras-chave com pesos, sem modelo treinado.</p>
+            </li>
+            <li class="tech-card">
+              <span class="tech-card__tag">Dados</span>
+              <h4>SQLite com FTS5</h4>
+              <p>Busca por texto dentro dos documentos. O banco é um índice que pode ser reconstruído a partir das pastas.</p>
+            </li>
+            <li class="tech-card">
+              <span class="tech-card__tag">Arquivos</span>
+              <h4>Conferência por hash</h4>
+              <p>Copia, confere o hash e só então remove o original. Também detecta documentos duplicados com SHA-256.</p>
+            </li>
+            <li class="tech-card">
+              <span class="tech-card__tag">Arquitetura</span>
+              <h4>Camadas e multiprocesso</h4>
+              <p>Um motor para as duas interfaces e a linha de comando, com fila persistente e OCR em processo separado.</p>
+            </li>
+            <li class="tech-card">
+              <span class="tech-card__tag">Consignado INSS</span>
+              <h4>Módulo de enquadramento</h4>
+              <p>Lê o extrato de consignado e compara com uma planilha de regras bancárias fornecida pelo usuário, mostrando o motivo de cada recusa.</p>
+            </li>
+            <li class="tech-card">
+              <span class="tech-card__tag">Qualidade</span>
+              <h4>pytest, ruff e mypy</h4>
+              <p>Testes automatizados, lint e tipagem strict no código do app para conferir o que a IA gerou.</p>
+            </li>
+            <li class="tech-card">
+              <span class="tech-card__tag">Licenciamento</span>
+              <h4>Ed25519</h4>
+              <p>Licenças assinadas, verificadas offline e vinculadas ao computador.</p>
+            </li>
+            <li class="tech-card">
+              <span class="tech-card__tag">Distribuição</span>
+              <h4>PyInstaller + Inno Setup</h4>
+              <p>Empacotamento para Windows. Por ser de uso particular, o app não está disponível para download.</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Métricas -->
+        <div class="case__stats" role="list" aria-label="Números do projeto">
+          <div class="stat" role="listitem">
+            <span class="stat__value">577</span>
+            <span class="stat__label">testes automatizados</span>
+          </div>
+          <div class="stat" role="listitem">
+            <span class="stat__value">Local</span>
+            <span class="stat__label">OCR sem API de nuvem</span>
+          </div>
+          <div class="stat" role="listitem">
+            <span class="stat__value">2026</span>
+            <span class="stat__label">desenvolvido em julho e outubro</span>
+          </div>
+          <div class="stat" role="listitem">
+            <span class="stat__value">strict</span>
+            <span class="stat__label">mypy no código do app</span>
+          </div>
+        </div>
+
+        <!-- O que ele faz -->
+        <div class="case__proof">
+          <h3 class="case__subtitle">O que ele faz</h3>
+          <ul class="proof-list" role="list">
+            <li><strong>Importação</strong>: lê PDF, JPG, PNG, TIFF, BMP, WEBP e TXT, por pasta monitorada ou importação manual.</li>
+            <li><strong>Tratamento de imagem</strong>: corrige inclinação de até 15 graus, ruído e contraste antes do OCR.</li>
+            <li><strong>Identificação</strong>: reconhece 11 tipos de documento, além de CPF, nome, empresa, endereço, mês, benefício do INSS e frente/verso de RG.</li>
+            <li><strong>Extrato do INSS</strong>: extrai margem e contratos do PDF de consignado (HISCON).</li>
+            <li><strong>Enquadramento</strong>: indica bancos e opções de portabilidade, refinanciamento e margem nova, com o motivo de cada recusa.</li>
+            <li><strong>Revisão</strong>: mostra o documento, os dados já preenchidos e o motivo da dúvida.</li>
+            <li><strong>Clientes</strong>: cadastro, anotações, checklist de documentos e exportação em ZIP.</li>
+            <li><strong>Backup</strong>: cópias diárias e semanais do banco, além de reindexação a partir das pastas.</li>
+            <li><strong>Privacidade</strong>: CPF mascarado nos logs e senha opcional para abrir o app.</li>
+            <li><strong>Uso</strong>: histórico de atividade, tema claro e escuro e linha de comando.</li>
+          </ul>
+
+          <p class="case__privacy-note">
+            <span class="case__privacy-icon" aria-hidden="true">🔒</span>
+            O ASM é um projeto de uso particular, por isso o código é fechado.
+            Posso mostrar como funciona e conversar sobre as decisões: <a href="#contato">me chame</a>.
+          </p>
+        </div>
+
+          </div>
+        </details>
+        <details class="project-details" id="lume">
+          <summary>
+            <h3 class="project-details__title">Lume</h3>
+            <span class="project-details__sub">telas e funções</span>
+            <span class="project-details__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="project-details__body">
+            <p class="section__lede">
+              App web que organiza as faturas do cartão: mostra para onde o dinheiro foi,
+              o que vence e quanto das parcelas ainda vem pela frente.
+            </p>
+            <ul class="traits" role="list" aria-label="Tecnologias do Lume">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Chart.js</li>
+              <li>Lucide</li>
+              <li>localStorage</li>
+              <li>IA generativa no desenvolvimento</li>
+            </ul>
+          <p class="case__status">
+            <strong>Feito para o meu uso, e funciona bem pra mim.</strong>
+            Desenvolvido com IA, roda no navegador e guarda os dados localmente.
+          </p>
+            <div class="case__media">
+              <figure class="media-frame media-frame--wide">
+                <a class="zoom" href="assets/img/lume-dashboard.png" target="_blank" rel="noopener" aria-label="Ampliar imagem: Dashboard do Lume com totais e gráficos por cartão e categoria"><img src="assets/img/lume-dashboard.png" alt="Dashboard do Lume com totais e gráficos por cartão e categoria" width="1428" height="900" loading="lazy" /></a>
+                <figcaption>Totais, categorias e evolução. <em>Dados fictícios.</em></figcaption>
+              </figure>
+              <figure class="media-frame media-frame--wide">
+                <a class="zoom" href="assets/img/lume-faturas.png" target="_blank" rel="noopener" aria-label="Ampliar imagem: Tela de faturas do Lume com compras, parcelas e responsável"><img src="assets/img/lume-faturas.png" alt="Tela de faturas do Lume com compras, parcelas e responsável" width="1428" height="900" loading="lazy" /></a>
+                <figcaption>Cada compra na fatura certa, com parcela e responsável. <em>Dados fictícios.</em></figcaption>
+              </figure>
+            </div>
+          <div class="case__stats" role="list" aria-label="O Lume em números">
+            <div class="stat" role="listitem">
+              <span class="stat__value">2</span>
+              <span class="stat__label">cartões, cada um com sua fatura</span>
+            </div>
+            <div class="stat" role="listitem">
+              <span class="stat__value">12x</span>
+              <span class="stat__label">máximo de parcelas por compra</span>
+            </div>
+            <div class="stat" role="listitem">
+              <span class="stat__value">6 meses</span>
+              <span class="stat__label">de evolução dos gastos em gráfico</span>
+            </div>
+            <div class="stat" role="listitem">
+              <span class="stat__value">12 meses</span>
+              <span class="stat__label">de parcelas futuras projetadas</span>
+            </div>
+          </div>
+
+          <ul class="tech-grid" role="list">
+            <li class="tech-card">
+              <span class="tech-card__tag">Compras</span>
+              <h4>Cada compra na fatura certa</h4>
+              <p>Cadastra, edita e exclui compras, calcula em qual fatura cada uma entra e distribui as parcelas.</p>
+            </li>
+            <li class="tech-card">
+              <span class="tech-card__tag">Dashboard</span>
+              <h4>Os gastos num olhar</h4>
+              <p>Totais, gráficos por categoria e evolução dos últimos 6 meses.</p>
+            </li>
+            <li class="tech-card">
+              <span class="tech-card__tag">Faturas</span>
+              <h4>Fácil de achar</h4>
+              <p>Faturas por mês, com busca, filtros, ordenação e o responsável por cada compra.</p>
+            </li>
+            <li class="tech-card">
+              <span class="tech-card__tag">Calendário</span>
+              <h4>Nada de perder a data</h4>
+              <p>Calendário com alertas de fechamento e de vencimento de cada cartão.</p>
+            </li>
+            <li class="tech-card">
+              <span class="tech-card__tag">Planejamento</span>
+              <h4>Metas e parcelamentos</h4>
+              <p>Metas por cartão e por categoria, com a projeção das parcelas dos próximos 12 meses.</p>
+            </li>
+            <li class="tech-card">
+              <span class="tech-card__tag">Dados</span>
+              <h4>Tudo no navegador</h4>
+              <p>Salva localmente, exporta e importa backup em JSON e tem atalhos de teclado.</p>
+            </li>
+          </ul>
+          </div>
+        </details>
+        </div>
+
+        <div class="case__more">
+          <h3 class="case__subtitle reveal">Outros projetos</h3>
+          <ul class="tech-grid" role="list">
+            <li class="tech-card reveal">
+              <span class="tech-card__tag">Desafio DIO · POO</span>
+              <h4>Sistema bancário</h4>
+              <p>Escrevi a primeira versão com funções. Depois estudei orientação a objetos com o modelo da DIO, fazendo pequenos ajustes: herança, classe abstrata e histórico de transações.</p>
+              <a class="tech-card__link" href="https://github.com/lpnetpy/Desafio_03" rel="noopener" target="_blank">Estudo em POO<span class="visually-hidden"> de Sistema bancário (abre em nova aba)</span></a>
+              <a class="tech-card__link" href="https://github.com/lpnetpy/desafio_python_dio_sistema_bancario" rel="noopener" target="_blank">Primeira versão<span class="visually-hidden"> de Sistema bancário (abre em nova aba)</span></a>
+            </li>
+            <li class="tech-card reveal">
+              <span class="tech-card__tag">Hardware · Linux</span>
+              <h4>Notebook reaproveitado</h4>
+              <p>Remontei praticamente do zero um Samsung RV411 antigo, trocando CPU, RAM e SSD por R$380. Instalei, configurei e otimizei o Linux Mint com TLP, zram e fstrim.</p>
+            </li>
+            <li class="tech-card reveal">
+              <span class="tech-card__tag">Automação · Com IA</span>
+              <h4>PulseKey</h4>
+              <p>Anti-AFK para Roblox com timer configurável: a cada intervalo, abre a janela do jogo e envia comandos como andar ou pular, evitando desconexão por inatividade.</p>
+            </li>
+            <li class="tech-card reveal">
+              <span class="tech-card__tag">Prática · Com IA</span>
+              <h4>Calculadora e Unit Converter</h4>
+              <p>Dois utilitários feitos com IA para praticar: uma calculadora de operações básicas e um conversor de unidades de medida em Kotlin.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SOBRE ===================== -->
+    <section class="section section--alt" id="sobre" aria-labelledby="sobre-titulo">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="eyebrow"><span class="eyebrow__num" aria-hidden="true">02</span>Sobre mim</p>
+          <h2 class="section__title" id="sobre-titulo">Estatística pra entender.<br />Código pra <em>construir</em>.</h2>
+        </header>
+
+        <div class="sobre__grid">
+          <div class="sobre__text reveal">
+            <p>
+              Sou estudante de <strong>Estatística na UFF</strong>, com interesse em programação,
+              automação, análise de dados e inteligência artificial. Tenho perfil analítico,
+              organizado e focado em resolver problemas.
+            </p>
+            <p>
+              Sou autodidata: aprendo com cursos, documentação e projetos práticos. Concluí o
+              bootcamp <strong>Vivo Python AI Backend Developer</strong> (DIO, 67h) e
+              <strong>uso IA generativa para desenvolver</strong>, como no ASM, meu projeto principal.
+            </p>
+            <p>
+              Busco estágio em <strong>Ciência de Dados, Análise de Dados, BI, IA ou
+              desenvolvimento Python/Backend</strong>.
+            </p>
+            <ul class="traits" role="list" aria-label="Competências">
+              <li>Facilidade de aprendizado</li>
+              <li>Pensamento analítico</li>
+              <li>Organização</li>
+              <li>Comunicação</li>
+              <li>Trabalho em equipe</li>
+              <li>Resolução de problemas</li>
+              <li>Proatividade</li>
+            </ul>
+          </div>
+
+          <aside class="d-12 sobre__facts reveal" aria-label="Resumo rápido">
+            <dl class="facts">
+              <div class="facts__item">
+                <dt>Formação</dt>
+                <dd>Estatística · UFF (2026 – atual)<span class="facts__detail">Disciplinas em 2026.2: Introdução à Estatística e Programação de Computadores</span></dd>
+              </div>
+              <div class="facts__item">
+                <dt>Procuro</dt>
+                <dd>Estágio</dd>
+              </div>
+              <div class="facts__item">
+                <dt>Áreas</dt>
+                <dd>Dados · BI · IA · Python/Backend</dd>
+              </div>
+              <div class="facts__item">
+                <dt>Idiomas</dt>
+                <dd>Português nativo · Inglês avançado</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+
+        <div class="schedule reveal" id="disponibilidade">
+          <div class="schedule__head">
+            <h3 class="schedule__title">Disponibilidade</h3>
+            <p>a partir de dezembro de 2026</p>
+          </div>
+          <dl class="schedule__list">
+            <div><dt>Segunda e quarta</dt><dd>a partir das 14h</dd></div>
+            <div><dt>Terça, quinta e sexta</dt><dd>dia inteiro</dd></div>
+            <div><dt>Carga</dt><dd>até 30h semanais</dd></div>
+          </dl>
+          <dl class="schedule__list">
+            <div><dt>Niterói</dt><dd>presencial, híbrido ou remoto</dd></div>
+            <div><dt>Rio de Janeiro</dt><dd>híbrido ou remoto</dd></div>
+          </dl>
+          <p class="schedule__note">Também aberto a projetos como freelancer.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== HABILIDADES E CURSOS ===================== -->
+    <section class="section" id="habilidades" aria-labelledby="habilidades-titulo">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="eyebrow"><span class="eyebrow__num" aria-hidden="true">03</span>Habilidades e cursos</p>
+          <h2 class="section__title" id="habilidades-titulo">O que já pratiquei e o que estou <em>estudando</em>.</h2>
+        </header>
+
+        <div class="learning">
+          <div class="learning__skills">
+            <div class="skillset reveal">
+              <h3 class="skillset__title">Prática</h3>
+              <ul class="skillset__list" role="list">
+                <li><strong>Python</strong> <span>POO, exceções e manipulação de arquivos</span></li>
+                <li><strong>Testes</strong> <span>TDD e testes automatizados</span></li>
+                <li><strong>Git &amp; GitHub</strong> <span>versionamento e publicação de projetos</span></li>
+                <li><strong>Automação &amp; desktop</strong> <span>processos e aplicações desktop</span></li>
+                <li><strong>Ferramentas</strong> <span>Excel, VS Code e Linux Mint</span></li>
+              </ul>
+            </div>
+            <div class="skillset reveal">
+              <h3 class="skillset__title">Fundamentos</h3>
+              <ul class="skillset__list" role="list">
+                <li><strong>FastAPI</strong> <span>base estudada no bootcamp</span></li>
+                <li><strong>SQL</strong> <span>MariaDB e SQLite</span></li>
+                <li><strong>NoSQL</strong> <span>MongoDB</span></li>
+                <li><strong>Algoritmos</strong> <span>lógica e estruturas de dados</span></li>
+                <li><strong>R</strong> <span>noções básicas e dados geoespaciais</span></li>
+                <li><strong>Java</strong> <span>fundamentos</span></li>
+              </ul>
+            </div>
+            <div class="skillset reveal">
+              <h3 class="skillset__title">IA</h3>
+              <ul class="skillset__list" role="list">
+                <li><strong>IA generativa</strong> <span>apoio ao desenvolvimento e à produtividade</span></li>
+                <li><strong>Microsoft AI Foundry</strong> <span>modelos, deployments e agentes, no curso da DIO</span></li>
+                <li><strong>Machine Learning</strong> <span>fundamentos teóricos</span></li>
+                <li><strong>PLN &amp; Visão Computacional</strong> <span>fundamentos teóricos</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="learning__courses reveal">
+            <div class="course-main">
+              <span class="tech-card__tag">Bootcamp · 67h</span>
+              <h3>Vivo - Python AI Backend Developer</h3>
+              <p>DIO · 2026</p>
+            </div>
+            <ul class="course-list" role="list">
+              <li><strong>GitHub Foundations</strong> <span>DataCamp · 9h · 2026</span></li>
+              <li><strong>Python</strong> <span>Santander Open Academy/DIO · 8h · 2026</span></li>
+              <li><strong>Excel</strong> <span>Santander Open Academy/DIO · 8h · 2026</span></li>
+              <li><strong>Microsoft - Foundry Agentic Engineer</strong> <span>DIO · 6h · 2026</span></li>
+              <li><strong>Trabalhando com dados geoespaciais no R</strong> <span>Oficina UFF/PROEX · 3h · 2026</span></li>
+              <li><strong>Introduction to GitHub Concepts</strong> <span>DataCamp · 2h · 2026</span></li>
+              <li><strong>OBLI, nível Bronze</strong> <span>Seleta Educação · 2025</span></li>
+              <li><strong>Ensino Médio</strong> <span>Concluído em 2025</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTATO ===================== -->
+    <section class="section section--alt section--contato" id="contato" aria-labelledby="contato-titulo">
+      <div class="container">
+        <header class="section__header section__header--center reveal">
+          <p class="eyebrow eyebrow--center"><span class="eyebrow__num" aria-hidden="true">04</span>Contato</p>
+          <h2 class="section__title" id="contato-titulo">Tem um problema<br />para <em>resolver com dados</em>?</h2>
+          <p class="section__lede section__lede--center">
+            Estou disponível para estágio em dados, BI, IA e desenvolvimento Python, e aberto a projetos como freelancer.
+          </p>
+        </header>
+
+        <div class="d-12 contato__actions reveal">
+          <a class="btn btn--primary btn--lg" href="https://www.linkedin.com/in/luanbraune/" rel="noopener" target="_blank">LinkedIn<span class="visually-hidden"> (abre em nova aba)</span></a>
+          <a class="btn btn--ghost btn--lg" href="https://github.com/lpnetpy" rel="noopener" target="_blank">GitHub<span class="visually-hidden"> (abre em nova aba)</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <p class="site-footer__brand">lpnet<span class="accent">py</span></p>
+
+      <ul class="site-footer__social" role="list" aria-label="Redes sociais">
+        <li><a href="https://www.linkedin.com/in/luanbraune/" rel="noopener" target="_blank">LinkedIn<span class="visually-hidden"> (abre em nova aba)</span></a></li>
+        <li><a href="https://github.com/lpnetpy" rel="noopener" target="_blank">GitHub<span class="visually-hidden"> (abre em nova aba)</span></a></li>
+      </ul>
+
+      <p class="site-footer__note">
+        © <span id="ano">2026</span> Luan Ribeiro Braune · HTML, CSS e JavaScript, desenvolvido com apoio de IA.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
