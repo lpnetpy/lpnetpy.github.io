@@ -106,10 +106,20 @@
       <div class="container">
         <header class="section__header reveal">
           <p class="eyebrow"><span class="eyebrow__num" aria-hidden="true">01</span>Projetos</p>
-          <h2 class="section__title" id="projeto-titulo">Três problemas, <em>três projetos</em>.</h2>
+          <h2 class="section__title" id="projeto-titulo">Quatro problemas, <em>quatro projetos</em>.</h2>
         </header>
 
         <div class="project-grid">
+          <a class="project-card reveal" href="#noticias">
+            <img src="assets/img/noticias-busca.png" alt="Exemplo da busca semântica: consulta sobre o dólar e as três notícias mais parecidas" width="1200" height="750" />
+            <span class="project-card__body">
+              <span class="tech-card__tag">Dados · Com IA</span>
+              <h3 class="project-card__title">Busca Semântica e Classificação de Notícias</h3>
+              <span class="project-card__text">Limpeza de notícias coletadas da web, um buscador que entende significado e um classificador de temas avaliado com rigor estatístico.</span>
+              <span class="project-card__metric"><strong>86%</strong> de acerto com embeddings</span>
+              <span class="project-card__more">Ver detalhes <span aria-hidden="true">↓</span></span>
+            </span>
+          </a>
           <a class="project-card reveal" href="#volei">
             <img src="assets/img/volei-painel.png" alt="Painel com simulador de jogo e ranking Elo" width="1225" height="900" />
             <span class="project-card__body">
@@ -141,7 +151,7 @@
             </span>
           </a>
         </div>
-        <p class="project-grid__note">Nas telas do ASM e do Lume, os dados são fictícios.</p>
+        <p class="project-grid__note">Nas telas do ASM e do Lume e nas notícias do desafio, os dados são fictícios.</p>
 
         <div class="analysis">
           <div class="analysis__head reveal">
@@ -247,6 +257,182 @@
         </div>
 
         <div class="project-list">
+        <details class="project-details" id="noticias">
+          <summary>
+            <h3 class="project-details__title">Busca Semântica e Classificação de Notícias</h3>
+            <span class="project-details__sub">limpeza, busca, classificação e avaliação</span>
+            <span class="project-details__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="project-details__body">
+            <p class="section__lede">
+              Desafio técnico do processo seletivo de estágio em Ciência de Dados da FGV IBRE: limpar
+              notícias coletadas da web, buscar por significado e classificar os temas.
+            </p>
+            <ul class="traits" role="list" aria-label="Tecnologias do projeto de notícias">
+              <li>Python</li>
+              <li>pandas</li>
+              <li>NumPy</li>
+              <li>BeautifulSoup</li>
+              <li>sentence-transformers</li>
+              <li>scikit-learn</li>
+              <li>TF-IDF</li>
+              <li>IA generativa no desenvolvimento</li>
+            </ul>
+          <p class="case__status">
+            <strong>Concluído, entregue em dezembro de 2026.</strong>
+            Usei o Claude como apoio para escrever o código e analisar os resultados. As decisões e as conclusões foram revisadas por mim.
+          </p>
+            <p class="project-link"><a class="btn btn--ghost" href="https://github.com/lpnetpy/desafio-ciencia-de-dados-fgv-ibre" rel="noopener" target="_blank">Ver código no GitHub<span class="visually-hidden"> (abre em nova aba)</span></a></p>
+
+            <div class="case__duo">
+              <article class="case-panel">
+                <h4 class="case-panel__title">O problema</h4>
+                <p>
+                  63 notícias econômicas fictícias vieram com o texto bruto de páginas web: HTML, scripts,
+                  rodapés, "Leia também", acentos codificados, duplicatas, e parte delas sem categoria.
+                  O desafio pedia limpar os textos, criar uma busca semântica e treinar um classificador
+                  de temas avaliado com honestidade.
+                </p>
+              </article>
+              <article class="case-panel case-panel--accent">
+                <h4 class="case-panel__title">A solução</h4>
+                <p>
+                  Limpei os textos, transformei cada notícia num vetor de significado com um modelo
+                  multilíngue que roda no próprio computador, montei a busca em cima desses vetores e
+                  comparei classificadores com <strong>TF-IDF</strong> e com <strong>embeddings</strong>.
+                </p>
+              </article>
+            </div>
+
+            <div class="case__pipeline case__pipeline--4" role="list" aria-label="O projeto em quatro etapas">
+              <div class="pipeline-step" role="listitem">
+                <span class="pipeline-step__num" aria-hidden="true">1</span>
+                <h5 class="pipeline-step__title">Limpeza</h5>
+                <p>BeautifulSoup e regex. 63 → 60 notícias: 1 vazia e 2 duplicadas removidas.</p>
+              </div>
+              <div class="pipeline-step" role="listitem">
+                <span class="pipeline-step__num" aria-hidden="true">2</span>
+                <h5 class="pipeline-step__title">Embeddings</h5>
+                <p>paraphrase-multilingual-MiniLM-L12-v2: leve, entende português e roda local.</p>
+              </div>
+              <div class="pipeline-step" role="listitem">
+                <span class="pipeline-step__num" aria-hidden="true">3</span>
+                <h5 class="pipeline-step__title">Busca</h5>
+                <p>Similaridade de cosseno, devolvendo as 3 notícias mais parecidas.</p>
+              </div>
+              <div class="pipeline-step" role="listitem">
+                <span class="pipeline-step__num" aria-hidden="true">4</span>
+                <h5 class="pipeline-step__title">Classificação</h5>
+                <p>TF-IDF + ComplementNB e, de bônus, embeddings + Regressão Logística.</p>
+              </div>
+            </div>
+
+            <div class="case__stats" role="list" aria-label="Resultados do projeto de notícias">
+              <div class="stat" role="listitem">
+                <span class="stat__value">86%</span>
+                <span class="stat__label">de acerto com embeddings, contra 79% com TF-IDF</span>
+              </div>
+              <div class="stat" role="listitem">
+                <span class="stat__value">7 de 8</span>
+                <span class="stat__label">em Atividade Econômica com embeddings (TF-IDF: 1 de 8)</span>
+              </div>
+              <div class="stat" role="listitem">
+                <span class="stat__value">16 de 25</span>
+                <span class="stat__label">rodadas em que os embeddings foram melhores</span>
+              </div>
+              <div class="stat" role="listitem">
+                <span class="stat__value">61–85%</span>
+                <span class="stat__label">intervalo de 95% para o acerto do TF-IDF (75% em 48)</span>
+              </div>
+            </div>
+
+            <div class="results-grid">
+              <figure class="chart">
+                <figcaption class="chart__title">Acurácia por modelo
+                  <span>Média de 25 avaliações (validação cruzada 5 × 5).</span>
+                </figcaption>
+                <ul class="chart__legend" role="list">
+                  <li><span class="key key--emb" aria-hidden="true"></span>Embeddings</li>
+                  <li><span class="key key--tfidf" aria-hidden="true"></span>TF-IDF</li>
+                  <li><span class="key key--base" aria-hidden="true"></span>Baseline</li>
+                </ul>
+                <svg class="chart__svg" viewBox="0 0 520 380" role="img" aria-labelledby="noticias-desc">
+                  <desc id="noticias-desc">Acurácia na validação cruzada: baseline 10,4%, TF-IDF com Regressão Logística 73,5%, com LinearSVC 77,7%, com ComplementNB 78,5%, embeddings com Regressão Logística 85,7%.</desc>
+                  <text class="chart__label" x="4" y="28">Baseline (chuta sempre a mesma)</text>
+                  <text class="chart__value" x="508" y="28" text-anchor="end">10,4%</text>
+                  <rect class="chart__track" x="4" y="40" width="504" height="18" rx="4" />
+                  <path class="chart__bar chart__bar--base" d="M4 40h48.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-48.0z"><title>Baseline (chuta sempre a mesma): acurácia 10,4%, F1-macro 0,03</title></path>
+                  <text class="chart__label" x="4" y="102">TF-IDF + Regressão Logística</text>
+                  <text class="chart__value" x="508" y="102" text-anchor="end">73,5%</text>
+                  <rect class="chart__track" x="4" y="114" width="504" height="18" rx="4" />
+                  <path class="chart__bar chart__bar--tfidf" d="M4 114h363.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-363.5z"><title>TF-IDF + Regressão Logística: acurácia 73,5%, F1-macro 0,69</title></path>
+                  <text class="chart__label" x="4" y="176">TF-IDF + LinearSVC</text>
+                  <text class="chart__value" x="508" y="176" text-anchor="end">77,7%</text>
+                  <rect class="chart__track" x="4" y="188" width="504" height="18" rx="4" />
+                  <path class="chart__bar chart__bar--tfidf" d="M4 188h384.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-384.5z"><title>TF-IDF + LinearSVC: acurácia 77,7%, F1-macro 0,73</title></path>
+                  <text class="chart__label" x="4" y="250">TF-IDF + ComplementNB</text>
+                  <text class="chart__value" x="508" y="250" text-anchor="end">78,5%</text>
+                  <rect class="chart__track" x="4" y="262" width="504" height="18" rx="4" />
+                  <path class="chart__bar chart__bar--tfidf" d="M4 262h388.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-388.5z"><title>TF-IDF + ComplementNB: acurácia 78,5%, F1-macro 0,74</title></path>
+                  <text class="chart__label" x="4" y="324">Embeddings + Regressão Logística</text>
+                  <text class="chart__value" x="508" y="324" text-anchor="end">85,7%</text>
+                  <rect class="chart__track" x="4" y="336" width="504" height="18" rx="4" />
+                  <path class="chart__bar chart__bar--emb" d="M4 336h424.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-424.5z"><title>Embeddings + Regressão Logística: acurácia 85,7%, F1-macro 0,82</title></path>
+                </svg>
+                <details class="chart__data">
+                  <summary>Ver números, com F1-macro</summary>
+                  <table>
+                    <thead><tr><th>Modelo</th><th>Acurácia</th><th>F1-macro</th></tr></thead>
+                    <tbody><tr><td>Baseline (chuta sempre a mesma)</td><td>10,4%</td><td>0,03</td></tr><tr><td>TF-IDF + Regressão Logística</td><td>73,5%</td><td>0,69</td></tr><tr><td>TF-IDF + LinearSVC</td><td>77,7%</td><td>0,73</td></tr><tr><td>TF-IDF + ComplementNB</td><td>78,5%</td><td>0,74</td></tr><tr><td>Embeddings + Regressão Logística</td><td>85,7%</td><td>0,82</td></tr></tbody>
+                  </table>
+                </details>
+              </figure>
+              <figure class="terminal">
+                <pre><span class="terminal__prompt">$</span> python src/busca.py "valorização do dólar e impacto nas exportações"
+  1. <span class="terminal__score">[0.596]</span> Dólar fecha acima de R$ 5,50 com aversão a risco no exterior
+  2. <span class="terminal__score">[0.551]</span> Real tem a maior desvalorização entre moedas emergentes em 2024
+  3. <span class="terminal__score">[0.545]</span> Importações de bens de capital caem 5% e refletem juros elevados</pre>
+                <figcaption>A 2ª notícia não usa as palavras da consulta, mas fala do mesmo fenômeno. É isso que a busca por significado capta.</figcaption>
+              </figure>
+            </div>
+
+            <ul class="tech-grid" role="list">
+              <li class="tech-card">
+                <span class="tech-card__tag">Dados</span>
+                <h4>Duplicatas fora antes de avaliar</h4>
+                <p>Senão a mesma notícia cairia no treino e no teste, e o modelo pareceria melhor do que é.</p>
+              </li>
+              <li class="tech-card">
+                <span class="tech-card__tag">Validação</span>
+                <h4>Validação cruzada repetida</h4>
+                <p>Estratificada, 5 × 5 = 25 avaliações. Com só 48 notícias rotuladas, um único sorteio de treino e teste daria uma nota instável.</p>
+              </li>
+              <li class="tech-card">
+                <span class="tech-card__tag">Sem vazamento</span>
+                <h4>TF-IDF dentro do pipeline</h4>
+                <p>O vocabulário é aprendido só com o treino de cada rodada, sem "espiar" o teste.</p>
+              </li>
+              <li class="tech-card">
+                <span class="tech-card__tag">Incerteza</span>
+                <h4>Intervalo de confiança de Wilson</h4>
+                <p>75% de acerto em 48 notícias significa algo entre 61% e 85%. Com amostra pequena, a incerteza importa.</p>
+              </li>
+              <li class="tech-card">
+                <span class="tech-card__tag">Bônus</span>
+                <h4>Comparação justa</h4>
+                <p>Embeddings e TF-IDF avaliados nos mesmos 25 sorteios e com os mesmos parâmetros, sem ajustar nada olhando o resultado.</p>
+              </li>
+            </ul>
+
+            <h4 class="case__subtitle">O que aprendi</h4>
+            <ul class="proof-list" role="list">
+              <li><strong>Temas com vocabulário próprio</strong>, como Inflação e Política Monetária, são fáceis. Categorias amplas, como Atividade Econômica, sofrem com TF-IDF.</li>
+              <li><strong>A busca sempre devolve 3 resultados</strong>, mesmo quando só existe 1 relevante. Um score mínimo resolveria.</li>
+              <li><strong>Os intervalos de confiança ainda se sobrepõem</strong>: os embeddings foram melhores na maioria das rodadas, mas com 48 notícias não dá para cravar.</li>
+              <li><strong>Notícias e números são fictícios</strong>, fornecidos pelo desafio.</li>
+            </ul>
+          </div>
+        </details>
         <details class="project-details" id="volei">
           <summary>
             <h3 class="project-details__title">Preditor de vôlei</h3>
